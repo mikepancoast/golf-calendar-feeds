@@ -12,7 +12,7 @@ DESCRIPTION:All-day tournament placeholders become timed U.S. viewing windo
 X-WR-CALDESC:All-day tournament placeholders become timed U.S. viewing wind
  ows when announced. Men’s PGA TOUR\, DP World Tour\, majors\, team cups\
  , selected amateur championships\, exhibitions\, TGL and Olympic golf.
-LAST-MODIFIED:20261125T133729Z
+LAST-MODIFIED:20261201T125858Z
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -906,26 +906,163 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:655a2402-a64c-58b2-8f90-694d447e5b30
-DTSTAMP:20261113T015616Z
-LAST-MODIFIED:20261113T015616Z
-SEQUENCE:2
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261207
-SUMMARY:Capital.com Australian Open
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:3
+DTSTART:20261202T200000Z
+DTEND:20261203T010000Z
+SUMMARY:Watch: Capital.com Australian Open — Golf Channel
 LOCATION:Kingston Heath Golf Club - Melbourne\, Australia
 DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
  e to Dubai ranking points: 3\,000.\nCourse(s): Kingston Heath Golf Club.\n
  Location: Melbourne\, Australia.\nSchedule details may change.\nPGA TOUR s
  ource: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-ann
  ounces-2027-schedule-through-tour-championship\nDP World Tour source: http
- s://www.europeantour.com/dpworld-tour/schedule/2027/\n\nViewing schedule p
- ending. This placeholder will become timed viewing entries when confirmed 
- coverage is announced.
-URL:https://www.europeantour.com/dpworld-tour/schedule/2027/
-CATEGORIES:SPORTS,GOLF,DP WORLD TOUR
+ s://www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament co
+ verage\nWatch on: Golf Channel\nDec 2\, 2:00 PM CST – Dec 2\, 7:00 PM CS
+ T\nTerritory: United States\nOfficial source: https://www.golfchannel.com/
+ dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt
+ -field-in-melbourne\nEastern time corroborated by broadcaster stream listi
+ ngs.
+URL:https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-o
+ pen-rory-mcilroy-headlines-dpwt-field-in-melbourne
+CATEGORIES:SPORTS,GOLF,BROADCAST
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Capital.com Australian Open — Golf Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:4b4ee212-1689-59b8-be35-75bdb22e3cc0
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:1
+DTSTART:20261203T010000Z
+DTEND:20261203T060000Z
+SUMMARY:Watch: Capital.com Australian Open — Golf Channel
+LOCATION:Kingston Heath Golf Club - Melbourne\, Australia
+DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
+ e to Dubai ranking points: 3\,000.\nCourse(s): Kingston Heath Golf Club.\n
+ Location: Melbourne\, Australia.\nSchedule details may change.\nPGA TOUR s
+ ource: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-ann
+ ounces-2027-schedule-through-tour-championship\nDP World Tour source: http
+ s://www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament co
+ verage\nWatch on: Golf Channel\nDec 2\, 7:00 PM CST – Dec 3\, 12:00 AM C
+ ST\nTerritory: United States\nOfficial source: https://www.golfchannel.com
+ /dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpw
+ t-field-in-melbourne\nEastern time corroborated by broadcaster stream list
+ ings.
+URL:https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-o
+ pen-rory-mcilroy-headlines-dpwt-field-in-melbourne
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Capital.com Australian Open — Golf Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:53b976a0-0d6c-57cd-9c5a-c569bef577c2
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:1
+DTSTART:20261204T010000Z
+DTEND:20261204T060000Z
+SUMMARY:Watch: Capital.com Australian Open — Golf Channel
+LOCATION:Kingston Heath Golf Club - Melbourne\, Australia
+DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
+ e to Dubai ranking points: 3\,000.\nCourse(s): Kingston Heath Golf Club.\n
+ Location: Melbourne\, Australia.\nSchedule details may change.\nPGA TOUR s
+ ource: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-ann
+ ounces-2027-schedule-through-tour-championship\nDP World Tour source: http
+ s://www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament co
+ verage\nWatch on: Golf Channel\nDec 3\, 7:00 PM CST – Dec 4\, 12:00 AM C
+ ST\nTerritory: United States\nOfficial source: https://www.golfchannel.com
+ /dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpw
+ t-field-in-melbourne\nEastern time corroborated by broadcaster stream list
+ ings.
+URL:https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-o
+ pen-rory-mcilroy-headlines-dpwt-field-in-melbourne
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Capital.com Australian Open — Golf Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:7d261b0a-981e-5a63-ba87-5af5d3088668
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:1
+DTSTART:20261205T010000Z
+DTEND:20261205T060000Z
+SUMMARY:Watch: Capital.com Australian Open — Golf Channel
+LOCATION:Kingston Heath Golf Club - Melbourne\, Australia
+DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
+ e to Dubai ranking points: 3\,000.\nCourse(s): Kingston Heath Golf Club.\n
+ Location: Melbourne\, Australia.\nSchedule details may change.\nPGA TOUR s
+ ource: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-ann
+ ounces-2027-schedule-through-tour-championship\nDP World Tour source: http
+ s://www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament co
+ verage\nWatch on: Golf Channel\nDec 4\, 7:00 PM CST – Dec 5\, 12:00 AM C
+ ST\nTerritory: United States\nOfficial source: https://www.golfchannel.com
+ /dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpw
+ t-field-in-melbourne\nEastern time corroborated by broadcaster stream list
+ ings.
+URL:https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-o
+ pen-rory-mcilroy-headlines-dpwt-field-in-melbourne
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Capital.com Australian Open — Golf Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:35ce6ef9-a7dc-5dc1-865c-beeab00342d2
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:1
+DTSTART:20261206T010000Z
+DTEND:20261206T060000Z
+SUMMARY:Watch: Capital.com Australian Open — Golf Channel
+LOCATION:Kingston Heath Golf Club - Melbourne\, Australia
+DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
+ e to Dubai ranking points: 3\,000.\nCourse(s): Kingston Heath Golf Club.\n
+ Location: Melbourne\, Australia.\nSchedule details may change.\nPGA TOUR s
+ ource: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-ann
+ ounces-2027-schedule-through-tour-championship\nDP World Tour source: http
+ s://www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament co
+ verage\nWatch on: Golf Channel\nDec 5\, 7:00 PM CST – Dec 6\, 12:00 AM C
+ ST\nTerritory: United States\nOfficial source: https://www.golfchannel.com
+ /dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpw
+ t-field-in-melbourne\nEastern time corroborated by broadcaster stream list
+ ings.
+URL:https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-o
+ pen-rory-mcilroy-headlines-dpwt-field-in-melbourne
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Capital.com Australian Open — Golf Channel
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:9533dc76-5988-5b1d-994e-8b57f45ccbab
@@ -1091,26 +1228,139 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:93315ad9-1878-5fba-9322-c2b899f78e2a
-DTSTAMP:20261113T015616Z
-LAST-MODIFIED:20261113T015616Z
-SEQUENCE:2
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261207
-SUMMARY:Nedbank Golf Challenge in honour of Gary Player
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:3
+DTSTART:20261203T090000Z
+DTEND:20261203T143000Z
+SUMMARY:Watch: Nedbank Golf Challenge in honour of Gary Player — Golf Cha
+ nnel
 LOCATION:Gary Player Country Club - Sun City\, South Africa
 DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
  e to Dubai ranking points: 4\,000.\nCourse(s): Gary Player Country Club.\n
  Location: Sun City\, South Africa.\nSchedule details may change.\nPGA TOUR
   source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-a
  nnounces-2027-schedule-through-tour-championship\nDP World Tour source: ht
- tps://www.europeantour.com/dpworld-tour/schedule/2027/\n\nViewing schedule
-  pending. This placeholder will become timed viewing entries when confirme
- d coverage is announced.
-URL:https://www.europeantour.com/dpworld-tour/schedule/2027/
-CATEGORIES:SPORTS,GOLF,DP WORLD TOUR
+ tps://www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament 
+ coverage\nWatch on: Golf Channel\nDec 3\, 3:00 AM CST – Dec 3\, 8:30 AM 
+ CST\nTerritory: United States\nOfficial source: https://www.golfchannel.co
+ m/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedba
+ nk-golf-challenge\nEastern time corroborated by broadcaster stream listing
+ s.
+URL:https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dech
+ ambeau-wyndham-clark-in-nedbank-golf-challenge
+CATEGORIES:SPORTS,GOLF,BROADCAST
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Nedbank Golf Challenge in honour of Gary Player — Golf
+  Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:795519be-76c6-55c3-9804-70c37fcb657c
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:1
+DTSTART:20261204T090000Z
+DTEND:20261204T143000Z
+SUMMARY:Watch: Nedbank Golf Challenge in honour of Gary Player — Golf Cha
+ nnel
+LOCATION:Gary Player Country Club - Sun City\, South Africa
+DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
+ e to Dubai ranking points: 4\,000.\nCourse(s): Gary Player Country Club.\n
+ Location: Sun City\, South Africa.\nSchedule details may change.\nPGA TOUR
+  source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-a
+ nnounces-2027-schedule-through-tour-championship\nDP World Tour source: ht
+ tps://www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament 
+ coverage\nWatch on: Golf Channel\nDec 4\, 3:00 AM CST – Dec 4\, 8:30 AM 
+ CST\nTerritory: United States\nOfficial source: https://www.golfchannel.co
+ m/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedba
+ nk-golf-challenge\nEastern time corroborated by broadcaster stream listing
+ s.
+URL:https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dech
+ ambeau-wyndham-clark-in-nedbank-golf-challenge
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Nedbank Golf Challenge in honour of Gary Player — Golf
+  Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:9710d36f-38e0-5785-b6d2-0137c5564836
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:1
+DTSTART:20261205T090000Z
+DTEND:20261205T143000Z
+SUMMARY:Watch: Nedbank Golf Challenge in honour of Gary Player — Golf Cha
+ nnel
+LOCATION:Gary Player Country Club - Sun City\, South Africa
+DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
+ e to Dubai ranking points: 4\,000.\nCourse(s): Gary Player Country Club.\n
+ Location: Sun City\, South Africa.\nSchedule details may change.\nPGA TOUR
+  source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-a
+ nnounces-2027-schedule-through-tour-championship\nDP World Tour source: ht
+ tps://www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament 
+ coverage\nWatch on: Golf Channel\nDec 5\, 3:00 AM CST – Dec 5\, 8:30 AM 
+ CST\nTerritory: United States\nOfficial source: https://www.golfchannel.co
+ m/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedba
+ nk-golf-challenge\nEastern time corroborated by broadcaster stream listing
+ s.
+URL:https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dech
+ ambeau-wyndham-clark-in-nedbank-golf-challenge
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Nedbank Golf Challenge in honour of Gary Player — Golf
+  Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:7f903576-a0fc-594a-8314-abb2f945e5a2
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:1
+DTSTART:20261206T090000Z
+DTEND:20261206T143000Z
+SUMMARY:Watch: Nedbank Golf Challenge in honour of Gary Player — Golf Cha
+ nnel
+LOCATION:Gary Player Country Club - Sun City\, South Africa
+DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
+ e to Dubai ranking points: 4\,000.\nCourse(s): Gary Player Country Club.\n
+ Location: Sun City\, South Africa.\nSchedule details may change.\nPGA TOUR
+  source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-a
+ nnounces-2027-schedule-through-tour-championship\nDP World Tour source: ht
+ tps://www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament 
+ coverage\nWatch on: Golf Channel\nDec 6\, 3:00 AM CST – Dec 6\, 8:30 AM 
+ CST\nTerritory: United States\nOfficial source: https://www.golfchannel.co
+ m/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedba
+ nk-golf-challenge\nEastern time corroborated by broadcaster stream listing
+ s.
+URL:https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dech
+ ambeau-wyndham-clark-in-nedbank-golf-challenge
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Nedbank Golf Challenge in honour of Gary Player — Golf
+  Channel
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:ed9e2dad-6759-58dd-b308-f0f35de58723

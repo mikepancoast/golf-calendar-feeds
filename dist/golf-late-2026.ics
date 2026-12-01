@@ -14,7 +14,7 @@ X-WR-CALDESC:Remaining 2026 PGA TOUR\, DP World Tour\, PGA TOUR Champions\,
   and nationally notable special events\, supplemented by the existing DP W
  orld Tour 2027 openers\, TGL\, and confirmed broadcast feeds. LPGA and LPG
  A co-sanctioned events are excluded.
-LAST-MODIFIED:20261125T133709Z
+LAST-MODIFIED:20261201T125858Z
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -842,8 +842,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:192e474c-4d36-50b4-8621-fc679489b37b
-DTSTAMP:20261125T133709Z
-LAST-MODIFIED:20261125T133709Z
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261130
@@ -1111,9 +1111,36 @@ DESCRIPTION:Watch: BMW Australian PGA Championship
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:urn:uuid:172be159-6ea7-53e6-adec-1687c1242eff
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:0
+DTSTART:20261202T200000Z
+DTEND:20261203T010000Z
+SUMMARY:Watch: Capital.com Australian Open
+DESCRIPTION:Live tournament coverage of Capital.com Australian Open.\nTour 
+ or organizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: Dec
+ ember 2\, 2026\, 3–8 p.m. ET.\nTerritory: United States.\nEastern time c
+ orroborated by broadcaster stream listings.\nBroadcast details may change.
+ \nOfficial source: https://www.golfchannel.com/dp-world-tour/news/capital-
+ com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne\nOffici
+ al announcement: https://www.golfchannel.com/watch/tournaments-and-streams
+URL:https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-o
+ pen-rory-mcilroy-headlines-dpwt-field-in-melbourne
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Capital.com Australian Open
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:urn:uuid:17f02984-e0f1-54f3-906d-1916e2e63e3a
-DTSTAMP:20261125T133709Z
-LAST-MODIFIED:20261125T133709Z
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
@@ -1154,8 +1181,8 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:5908506f-25ac-5fd8-ad60-e58097a61c7f
-DTSTAMP:20261125T133709Z
-LAST-MODIFIED:20261125T133709Z
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
@@ -1197,6 +1224,34 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:urn:uuid:99cad78d-314f-5d26-8a86-aad0d76838e6
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:0
+DTSTART:20261203T010000Z
+DTEND:20261203T060000Z
+SUMMARY:Watch: Capital.com Australian Open
+DESCRIPTION:Live tournament coverage of Capital.com Australian Open.\nTour 
+ or organizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: Dec
+ ember 2\, 2026\, 8 p.m.–1 a.m. next day ET.\nTerritory: United States.\n
+ Eastern time corroborated by broadcaster stream listings.\nBroadcast detai
+ ls may change.\nOfficial source: https://www.golfchannel.com/dp-world-tour
+ /news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-mel
+ bourne\nOfficial announcement: https://www.golfchannel.com/watch/tournamen
+ ts-and-streams
+URL:https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-o
+ pen-rory-mcilroy-headlines-dpwt-field-in-melbourne
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Capital.com Australian Open
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:urn:uuid:1deb0b1b-cb20-586c-9189-bcac6a94092c
 DTSTAMP:20261120T130506Z
 LAST-MODIFIED:20261120T130506Z
@@ -1218,6 +1273,33 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Watch: Hero World Challenge
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:bd5de0ab-ddab-5509-b205-28619fed0dc5
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:0
+DTSTART:20261203T090000Z
+DTEND:20261203T143000Z
+SUMMARY:Watch: Nedbank Golf Challenge
+DESCRIPTION:Live tournament coverage of Nedbank Golf Challenge.\nTour or or
+ ganizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: December
+  3\, 2026\, 4–9:30 a.m. ET.\nTerritory: United States.\nEastern time cor
+ roborated by broadcaster stream listings.\nBroadcast details may change.\n
+ Official source: https://www.golfchannel.com/dp-world-tour/news/how-to-wat
+ ch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge\nOfficial ann
+ ouncement: https://www.golfchannel.com/watch/tournaments-and-streams
+URL:https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dech
+ ambeau-wyndham-clark-in-nedbank-golf-challenge
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Nedbank Golf Challenge
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1271,6 +1353,34 @@ DESCRIPTION:Watch: Skechers World Champions Cup supporting Shriners Childre
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:urn:uuid:36ff5298-13e7-5830-b7ec-c31e4085facd
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:0
+DTSTART:20261204T010000Z
+DTEND:20261204T060000Z
+SUMMARY:Watch: Capital.com Australian Open
+DESCRIPTION:Live tournament coverage of Capital.com Australian Open.\nTour 
+ or organizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: Dec
+ ember 3\, 2026\, 8 p.m.–1 a.m. next day ET.\nTerritory: United States.\n
+ Eastern time corroborated by broadcaster stream listings.\nBroadcast detai
+ ls may change.\nOfficial source: https://www.golfchannel.com/dp-world-tour
+ /news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-mel
+ bourne\nOfficial announcement: https://www.golfchannel.com/watch/tournamen
+ ts-and-streams
+URL:https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-o
+ pen-rory-mcilroy-headlines-dpwt-field-in-melbourne
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Capital.com Australian Open
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:urn:uuid:cd789c68-8881-5e87-b724-65902e503098
 DTSTAMP:20261120T130506Z
 LAST-MODIFIED:20261120T130506Z
@@ -1292,6 +1402,33 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Watch: Hero World Challenge
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:3322e384-0370-552e-bee2-b4680e7ad71e
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:0
+DTSTART:20261204T090000Z
+DTEND:20261204T143000Z
+SUMMARY:Watch: Nedbank Golf Challenge
+DESCRIPTION:Live tournament coverage of Nedbank Golf Challenge.\nTour or or
+ ganizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: December
+  4\, 2026\, 4–9:30 a.m. ET.\nTerritory: United States.\nEastern time cor
+ roborated by broadcaster stream listings.\nBroadcast details may change.\n
+ Official source: https://www.golfchannel.com/dp-world-tour/news/how-to-wat
+ ch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge\nOfficial ann
+ ouncement: https://www.golfchannel.com/watch/tournaments-and-streams
+URL:https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dech
+ ambeau-wyndham-clark-in-nedbank-golf-challenge
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Nedbank Golf Challenge
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1345,6 +1482,34 @@ DESCRIPTION:Watch: Skechers World Champions Cup supporting Shriners Childre
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:urn:uuid:0609659d-3518-5e6f-a337-948389df625d
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:0
+DTSTART:20261205T010000Z
+DTEND:20261205T060000Z
+SUMMARY:Watch: Capital.com Australian Open
+DESCRIPTION:Live tournament coverage of Capital.com Australian Open.\nTour 
+ or organizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: Dec
+ ember 4\, 2026\, 8 p.m.–1 a.m. next day ET.\nTerritory: United States.\n
+ Eastern time corroborated by broadcaster stream listings.\nBroadcast detai
+ ls may change.\nOfficial source: https://www.golfchannel.com/dp-world-tour
+ /news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-mel
+ bourne\nOfficial announcement: https://www.golfchannel.com/watch/tournamen
+ ts-and-streams
+URL:https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-o
+ pen-rory-mcilroy-headlines-dpwt-field-in-melbourne
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Capital.com Australian Open
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:urn:uuid:8b40df22-f539-52ed-973e-1a60f6ea3845
 DTSTAMP:20261103T142413Z
 LAST-MODIFIED:20261103T142413Z
@@ -1389,6 +1554,61 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Watch: Hero World Challenge
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:204f394d-aaeb-57dd-93bb-34e8351bc6dc
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:0
+DTSTART:20261205T090000Z
+DTEND:20261205T143000Z
+SUMMARY:Watch: Nedbank Golf Challenge
+DESCRIPTION:Live tournament coverage of Nedbank Golf Challenge.\nTour or or
+ ganizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: December
+  5\, 2026\, 4–9:30 a.m. ET.\nTerritory: United States.\nEastern time cor
+ roborated by broadcaster stream listings.\nBroadcast details may change.\n
+ Official source: https://www.golfchannel.com/dp-world-tour/news/how-to-wat
+ ch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge\nOfficial ann
+ ouncement: https://www.golfchannel.com/watch/tournaments-and-streams
+URL:https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dech
+ ambeau-wyndham-clark-in-nedbank-golf-challenge
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Nedbank Golf Challenge
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:cba7aada-b4e6-5f4a-8486-123e6bc18779
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:0
+DTSTART:20261206T010000Z
+DTEND:20261206T060000Z
+SUMMARY:Watch: Capital.com Australian Open
+DESCRIPTION:Live tournament coverage of Capital.com Australian Open.\nTour 
+ or organizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: Dec
+ ember 5\, 2026\, 8 p.m.–1 a.m. next day ET.\nTerritory: United States.\n
+ Eastern time corroborated by broadcaster stream listings.\nBroadcast detai
+ ls may change.\nOfficial source: https://www.golfchannel.com/dp-world-tour
+ /news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-mel
+ bourne\nOfficial announcement: https://www.golfchannel.com/watch/tournamen
+ ts-and-streams
+URL:https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-o
+ pen-rory-mcilroy-headlines-dpwt-field-in-melbourne
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Capital.com Australian Open
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1437,6 +1657,33 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Watch: Hero World Challenge
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:43fa94bc-e12c-5a40-abb3-6497dcbe99a1
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
+SEQUENCE:0
+DTSTART:20261206T090000Z
+DTEND:20261206T143000Z
+SUMMARY:Watch: Nedbank Golf Challenge
+DESCRIPTION:Live tournament coverage of Nedbank Golf Challenge.\nTour or or
+ ganizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: December
+  6\, 2026\, 4–9:30 a.m. ET.\nTerritory: United States.\nEastern time cor
+ roborated by broadcaster stream listings.\nBroadcast details may change.\n
+ Official source: https://www.golfchannel.com/dp-world-tour/news/how-to-wat
+ ch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge\nOfficial ann
+ ouncement: https://www.golfchannel.com/watch/tournaments-and-streams
+URL:https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dech
+ ambeau-wyndham-clark-in-nedbank-golf-challenge
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: Nedbank Golf Challenge
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1491,8 +1738,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:deba6425-ce18-545e-9482-88e97f2b2930
-DTSTAMP:20261125T133709Z
-LAST-MODIFIED:20261125T133709Z
+DTSTAMP:20261201T125858Z
+LAST-MODIFIED:20261201T125858Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261214

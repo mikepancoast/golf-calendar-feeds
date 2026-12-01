@@ -3,7 +3,7 @@
     "name": "Golf Broadcast Schedule",
     "description": "Confirmed television and streaming windows for tournaments in the golf calendar. Times are stored in UTC and displayed in the subscriber's local time zone.",
     "namespace": "8de9f640-2344-4bcd-a3bf-2d2a79b244f1",
-    "generatedAt": "20261125T133709Z",
+    "generatedAt": "20261201T125858Z",
     "sourceUrls": [
       "https://www.pgatour.com/watch",
       "https://internationalmedia.pgatour.com/schedules",
@@ -911,6 +911,204 @@
       "lastModified": "20261125T133709Z",
       "alarmMinutes": 15,
       "tournamentId": "dp-001"
+    },
+    {
+      "id": "nedbank-2026-12-03-04-golf-channel",
+      "summary": "Watch: Nedbank Golf Challenge",
+      "tournament": "Nedbank Golf Challenge",
+      "tournamentId": "dp-003",
+      "tour": "DP World Tour",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2026-12-03T09:00:00Z",
+      "endUtc": "2026-12-03T14:30:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "December 3, 2026, 4\u20139:30 a.m. ET",
+      "territory": "United States",
+      "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge",
+      "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
+      "note": "Eastern time corroborated by broadcaster stream listings.",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261201T125858Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "nedbank-2026-12-04-04-golf-channel",
+      "summary": "Watch: Nedbank Golf Challenge",
+      "tournament": "Nedbank Golf Challenge",
+      "tournamentId": "dp-003",
+      "tour": "DP World Tour",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2026-12-04T09:00:00Z",
+      "endUtc": "2026-12-04T14:30:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "December 4, 2026, 4\u20139:30 a.m. ET",
+      "territory": "United States",
+      "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge",
+      "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
+      "note": "Eastern time corroborated by broadcaster stream listings.",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261201T125858Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "nedbank-2026-12-05-04-golf-channel",
+      "summary": "Watch: Nedbank Golf Challenge",
+      "tournament": "Nedbank Golf Challenge",
+      "tournamentId": "dp-003",
+      "tour": "DP World Tour",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2026-12-05T09:00:00Z",
+      "endUtc": "2026-12-05T14:30:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "December 5, 2026, 4\u20139:30 a.m. ET",
+      "territory": "United States",
+      "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge",
+      "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
+      "note": "Eastern time corroborated by broadcaster stream listings.",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261201T125858Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "nedbank-2026-12-06-04-golf-channel",
+      "summary": "Watch: Nedbank Golf Challenge",
+      "tournament": "Nedbank Golf Challenge",
+      "tournamentId": "dp-003",
+      "tour": "DP World Tour",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2026-12-06T09:00:00Z",
+      "endUtc": "2026-12-06T14:30:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "December 6, 2026, 4\u20139:30 a.m. ET",
+      "territory": "United States",
+      "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge",
+      "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
+      "note": "Eastern time corroborated by broadcaster stream listings.",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261201T125858Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "australian-open-2026-12-02-15-golf-channel",
+      "summary": "Watch: Capital.com Australian Open",
+      "tournament": "Capital.com Australian Open",
+      "tournamentId": "dp-002",
+      "tour": "DP World Tour",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2026-12-02T20:00:00Z",
+      "endUtc": "2026-12-03T01:00:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "December 2, 2026, 3\u20138 p.m. ET",
+      "territory": "United States",
+      "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
+      "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
+      "note": "Eastern time corroborated by broadcaster stream listings.",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261201T125858Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "australian-open-2026-12-02-20-golf-channel",
+      "summary": "Watch: Capital.com Australian Open",
+      "tournament": "Capital.com Australian Open",
+      "tournamentId": "dp-002",
+      "tour": "DP World Tour",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2026-12-03T01:00:00Z",
+      "endUtc": "2026-12-03T06:00:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "December 2, 2026, 8 p.m.\u20131 a.m. next day ET",
+      "territory": "United States",
+      "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
+      "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
+      "note": "Eastern time corroborated by broadcaster stream listings.",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261201T125858Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "australian-open-2026-12-03-20-golf-channel",
+      "summary": "Watch: Capital.com Australian Open",
+      "tournament": "Capital.com Australian Open",
+      "tournamentId": "dp-002",
+      "tour": "DP World Tour",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2026-12-04T01:00:00Z",
+      "endUtc": "2026-12-04T06:00:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "December 3, 2026, 8 p.m.\u20131 a.m. next day ET",
+      "territory": "United States",
+      "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
+      "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
+      "note": "Eastern time corroborated by broadcaster stream listings.",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261201T125858Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "australian-open-2026-12-04-20-golf-channel",
+      "summary": "Watch: Capital.com Australian Open",
+      "tournament": "Capital.com Australian Open",
+      "tournamentId": "dp-002",
+      "tour": "DP World Tour",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2026-12-05T01:00:00Z",
+      "endUtc": "2026-12-05T06:00:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "December 4, 2026, 8 p.m.\u20131 a.m. next day ET",
+      "territory": "United States",
+      "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
+      "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
+      "note": "Eastern time corroborated by broadcaster stream listings.",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261201T125858Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "australian-open-2026-12-05-20-golf-channel",
+      "summary": "Watch: Capital.com Australian Open",
+      "tournament": "Capital.com Australian Open",
+      "tournamentId": "dp-002",
+      "tour": "DP World Tour",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2026-12-06T01:00:00Z",
+      "endUtc": "2026-12-06T06:00:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "December 5, 2026, 8 p.m.\u20131 a.m. next day ET",
+      "territory": "United States",
+      "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
+      "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
+      "note": "Eastern time corroborated by broadcaster stream listings.",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261201T125858Z",
+      "alarmMinutes": 15
     }
   ]
 }
