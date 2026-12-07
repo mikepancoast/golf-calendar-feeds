@@ -710,9 +710,9 @@
     },
     "event-002": {
       "id": "event-002",
-      "fingerprint": "{\"id\":\"event-002\",\"summary\":\"The Sentry\",\"start\":\"2027-01-27\",\"end\":\"2027-01-30\",\"officialWeek\":\"Jan. 25-30, 2027\",\"course\":\"Torrey Pines Golf Course (South Course, North Course)\",\"location\":\"Torrey Pines Golf Course (South Course, North Course) - San Diego, California, USA\",\"points\":500,\"type\":\"Regular Season\",\"note\":\"Wednesday-Saturday competition; the only scheduled Saturday finish on TOUR.\",\"tours\":[\"PGA TOUR\"],\"description\":\"Tours: PGA TOUR.\\nPGA TOUR classification: Regular Season.\\nOfficial tournament week: Jan. 25-30, 2027.\\nFedExCup points: 500.\\nCourse(s): Torrey Pines Golf Course (South Course, North Course).\\nLocation: San Diego, California, USA.\\nWednesday-Saturday competition; the only scheduled Saturday finish on TOUR.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nViewing schedule pending. This placeholder will become timed viewing entries when confirmed coverage is announced.\",\"url\":\"https://www.pgatour.com/schedule/2027\",\"categories\":[\"SPORTS\",\"GOLF\",\"PGA TOUR\"],\"uid\":\"urn:uuid:4ad7964d-f61a-5f22-8788-bf16fc378895\"}",
-      "sequence": 2,
-      "lastModified": "20261113T015616Z"
+      "fingerprint": "{\"id\":\"event-002\",\"summary\":\"Watch: The Sentry — Golf Channel\",\"startUtc\":\"2027-01-27T20:00:00Z\",\"endUtc\":\"2027-01-28T00:00:00Z\",\"status\":\"CONFIRMED\",\"location\":\"Torrey Pines Golf Course (South Course, North Course) - San Diego, California, USA\",\"url\":\"https://www.sentry.com/golf/the-sentry\",\"description\":\"Tours: PGA TOUR.\\nPGA TOUR classification: Regular Season.\\nOfficial tournament week: Jan. 25-30, 2027.\\nFedExCup points: 500.\\nCourse(s): Torrey Pines Golf Course (South Course, North Course).\\nLocation: San Diego, California, USA.\\nWednesday-Saturday competition; the only scheduled Saturday finish on TOUR.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nLive tournament coverage\\nWatch on: Golf Channel\\nJan 27, 2:00 PM CST – Jan 27, 6:00 PM CST\\nTerritory: United States\\nOfficial source: https://www.sentry.com/golf/the-sentry\",\"categories\":[\"SPORTS\",\"GOLF\",\"BROADCAST\"],\"alarmMinutes\":15,\"uid\":\"urn:uuid:4ad7964d-f61a-5f22-8788-bf16fc378895\"}",
+      "sequence": 3,
+      "lastModified": "20261207T143004Z"
     },
     "dp-007": {
       "id": "dp-007",
@@ -1361,6 +1361,36 @@
       "fingerprint": "{\"id\":\"nedbank-2026-12-06-04-golf-channel\",\"summary\":\"Watch: Nedbank Golf Challenge in honour of Gary Player — Golf Channel\",\"startUtc\":\"2026-12-06T09:00:00Z\",\"endUtc\":\"2026-12-06T14:30:00Z\",\"status\":\"CONFIRMED\",\"location\":\"Gary Player Country Club - Sun City, South Africa\",\"url\":\"https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge\",\"description\":\"Tours: DP World Tour.\\nDP World Tour swing: Opening Swing.\\nRace to Dubai ranking points: 4,000.\\nCourse(s): Gary Player Country Club.\\nLocation: Sun City, South Africa.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nLive tournament coverage\\nWatch on: Golf Channel\\nDec 6, 3:00 AM CST – Dec 6, 8:30 AM CST\\nTerritory: United States\\nOfficial source: https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge\\nEastern time corroborated by broadcaster stream listings.\",\"categories\":[\"SPORTS\",\"GOLF\",\"BROADCAST\"],\"alarmMinutes\":15,\"uid\":\"urn:uuid:7f903576-a0fc-594a-8314-abb2f945e5a2\"}",
       "sequence": 1,
       "lastModified": "20261201T125858Z"
+    },
+    "sentry-2027-2027-01-28-golf-channel": {
+      "id": "sentry-2027-2027-01-28-golf-channel",
+      "fingerprint": "{\"id\":\"sentry-2027-2027-01-28-golf-channel\",\"summary\":\"Watch: The Sentry — Golf Channel\",\"startUtc\":\"2027-01-28T20:00:00Z\",\"endUtc\":\"2027-01-29T00:00:00Z\",\"status\":\"CONFIRMED\",\"location\":\"Torrey Pines Golf Course (South Course, North Course) - San Diego, California, USA\",\"url\":\"https://www.sentry.com/golf/the-sentry\",\"description\":\"Tours: PGA TOUR.\\nPGA TOUR classification: Regular Season.\\nOfficial tournament week: Jan. 25-30, 2027.\\nFedExCup points: 500.\\nCourse(s): Torrey Pines Golf Course (South Course, North Course).\\nLocation: San Diego, California, USA.\\nWednesday-Saturday competition; the only scheduled Saturday finish on TOUR.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nLive tournament coverage\\nWatch on: Golf Channel\\nJan 28, 2:00 PM CST – Jan 28, 6:00 PM CST\\nTerritory: United States\\nOfficial source: https://www.sentry.com/golf/the-sentry\",\"categories\":[\"SPORTS\",\"GOLF\",\"BROADCAST\"],\"alarmMinutes\":15,\"uid\":\"urn:uuid:eda5c4dc-059c-5095-be9d-e5373d19e89e\"}",
+      "sequence": 1,
+      "lastModified": "20261207T143004Z"
+    },
+    "sentry-2027-2027-01-29-golf-channel": {
+      "id": "sentry-2027-2027-01-29-golf-channel",
+      "fingerprint": "{\"id\":\"sentry-2027-2027-01-29-golf-channel\",\"summary\":\"Watch: The Sentry — Golf Channel\",\"startUtc\":\"2027-01-29T20:00:00Z\",\"endUtc\":\"2027-01-29T22:00:00Z\",\"status\":\"CONFIRMED\",\"location\":\"Torrey Pines Golf Course (South Course, North Course) - San Diego, California, USA\",\"url\":\"https://www.sentry.com/golf/the-sentry\",\"description\":\"Tours: PGA TOUR.\\nPGA TOUR classification: Regular Season.\\nOfficial tournament week: Jan. 25-30, 2027.\\nFedExCup points: 500.\\nCourse(s): Torrey Pines Golf Course (South Course, North Course).\\nLocation: San Diego, California, USA.\\nWednesday-Saturday competition; the only scheduled Saturday finish on TOUR.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nLive tournament coverage\\nWatch on: Golf Channel\\nJan 29, 2:00 PM CST – Jan 29, 4:00 PM CST\\nTerritory: United States\\nOfficial source: https://www.sentry.com/golf/the-sentry\",\"categories\":[\"SPORTS\",\"GOLF\",\"BROADCAST\"],\"alarmMinutes\":15,\"uid\":\"urn:uuid:95c7ef20-0d95-5db9-94f8-75ce285f0e5f\"}",
+      "sequence": 1,
+      "lastModified": "20261207T143004Z"
+    },
+    "sentry-2027-2027-01-29-cbs": {
+      "id": "sentry-2027-2027-01-29-cbs",
+      "fingerprint": "{\"id\":\"sentry-2027-2027-01-29-cbs\",\"summary\":\"Watch: The Sentry — CBS\",\"startUtc\":\"2027-01-29T22:00:00Z\",\"endUtc\":\"2027-01-30T01:00:00Z\",\"status\":\"CONFIRMED\",\"location\":\"Torrey Pines Golf Course (South Course, North Course) - San Diego, California, USA\",\"url\":\"https://www.sentry.com/golf/the-sentry\",\"description\":\"Tours: PGA TOUR.\\nPGA TOUR classification: Regular Season.\\nOfficial tournament week: Jan. 25-30, 2027.\\nFedExCup points: 500.\\nCourse(s): Torrey Pines Golf Course (South Course, North Course).\\nLocation: San Diego, California, USA.\\nWednesday-Saturday competition; the only scheduled Saturday finish on TOUR.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nLive tournament coverage\\nWatch on: CBS\\nJan 29, 4:00 PM CST – Jan 29, 7:00 PM CST\\nTerritory: United States\\nOfficial source: https://www.sentry.com/golf/the-sentry\",\"categories\":[\"SPORTS\",\"GOLF\",\"BROADCAST\"],\"alarmMinutes\":15,\"uid\":\"urn:uuid:905917d4-dbb0-51dc-b3fd-f9d7eda7cc99\"}",
+      "sequence": 1,
+      "lastModified": "20261207T143004Z"
+    },
+    "sentry-2027-2027-01-30-golf-channel": {
+      "id": "sentry-2027-2027-01-30-golf-channel",
+      "fingerprint": "{\"id\":\"sentry-2027-2027-01-30-golf-channel\",\"summary\":\"Watch: The Sentry — Golf Channel\",\"startUtc\":\"2027-01-30T19:00:00Z\",\"endUtc\":\"2027-01-30T21:00:00Z\",\"status\":\"CONFIRMED\",\"location\":\"Torrey Pines Golf Course (South Course, North Course) - San Diego, California, USA\",\"url\":\"https://www.sentry.com/golf/the-sentry\",\"description\":\"Tours: PGA TOUR.\\nPGA TOUR classification: Regular Season.\\nOfficial tournament week: Jan. 25-30, 2027.\\nFedExCup points: 500.\\nCourse(s): Torrey Pines Golf Course (South Course, North Course).\\nLocation: San Diego, California, USA.\\nWednesday-Saturday competition; the only scheduled Saturday finish on TOUR.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nLive tournament coverage\\nWatch on: Golf Channel\\nJan 30, 1:00 PM CST – Jan 30, 3:00 PM CST\\nTerritory: United States\\nOfficial source: https://www.sentry.com/golf/the-sentry\",\"categories\":[\"SPORTS\",\"GOLF\",\"BROADCAST\"],\"alarmMinutes\":15,\"uid\":\"urn:uuid:eb2c8e10-d4d6-566a-915c-7b72b90d3bfc\"}",
+      "sequence": 1,
+      "lastModified": "20261207T143004Z"
+    },
+    "sentry-2027-2027-01-30-cbs": {
+      "id": "sentry-2027-2027-01-30-cbs",
+      "fingerprint": "{\"id\":\"sentry-2027-2027-01-30-cbs\",\"summary\":\"Watch: The Sentry — CBS\",\"startUtc\":\"2027-01-30T21:00:00Z\",\"endUtc\":\"2027-01-31T01:00:00Z\",\"status\":\"CONFIRMED\",\"location\":\"Torrey Pines Golf Course (South Course, North Course) - San Diego, California, USA\",\"url\":\"https://www.sentry.com/golf/the-sentry\",\"description\":\"Tours: PGA TOUR.\\nPGA TOUR classification: Regular Season.\\nOfficial tournament week: Jan. 25-30, 2027.\\nFedExCup points: 500.\\nCourse(s): Torrey Pines Golf Course (South Course, North Course).\\nLocation: San Diego, California, USA.\\nWednesday-Saturday competition; the only scheduled Saturday finish on TOUR.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nLive tournament coverage\\nWatch on: CBS\\nJan 30, 3:00 PM CST – Jan 30, 7:00 PM CST\\nTerritory: United States\\nOfficial source: https://www.sentry.com/golf/the-sentry\",\"categories\":[\"SPORTS\",\"GOLF\",\"BROADCAST\"],\"alarmMinutes\":15,\"uid\":\"urn:uuid:c8d5d6de-c2a3-5d74-bc4d-8f21bbd4d8e0\"}",
+      "sequence": 1,
+      "lastModified": "20261207T143004Z"
     }
   },
   "retired": [],
@@ -1374,7 +1404,8 @@
     "event:optum-golf-channel-games-2026-12-16-golf-channel-usa-network": "optum-golf-channel-games-2026-12-16-golf-channel-usa-network",
     "dp-001": "bmw-australian-pga-2026-2026-11-25-mobile",
     "dp-002": "australian-open-2026-12-02-15-golf-channel",
-    "dp-003": "nedbank-2026-12-03-04-golf-channel"
+    "dp-003": "nedbank-2026-12-03-04-golf-channel",
+    "event-002": "sentry-2027-2027-01-27-golf-channel"
   },
   "retiredHistory": [
     {

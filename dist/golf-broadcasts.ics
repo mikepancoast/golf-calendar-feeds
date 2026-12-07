@@ -12,7 +12,7 @@ DESCRIPTION:All-day tournament placeholders become timed U.S. viewing windo
 X-WR-CALDESC:All-day tournament placeholders become timed U.S. viewing wind
  ows when announced. Men’s PGA TOUR\, DP World Tour\, majors\, team cups\
  , selected amateur championships\, exhibitions\, TGL and Olympic golf.
-LAST-MODIFIED:20261201T125858Z
+LAST-MODIFIED:20261207T143004Z
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -1700,12 +1700,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:4ad7964d-f61a-5f22-8788-bf16fc378895
-DTSTAMP:20261113T015616Z
-LAST-MODIFIED:20261113T015616Z
-SEQUENCE:2
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270131
-SUMMARY:The Sentry
+DTSTAMP:20261207T143004Z
+LAST-MODIFIED:20261207T143004Z
+SEQUENCE:3
+DTSTART:20270127T200000Z
+DTEND:20270128T000000Z
+SUMMARY:Watch: The Sentry — Golf Channel
 LOCATION:Torrey Pines Golf Course (South Course\, North Course) - San Diego
  \, California\, USA
 DESCRIPTION:Tours: PGA TOUR.\nPGA TOUR classification: Regular Season.\nOff
@@ -1715,14 +1715,178 @@ DESCRIPTION:Tours: PGA TOUR.\nPGA TOUR classification: Regular Season.\nOff
  uled Saturday finish on TOUR.\nSchedule details may change.\nPGA TOUR sour
  ce: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announ
  ces-2027-schedule-through-tour-championship\nDP World Tour source: https:/
- /www.europeantour.com/dpworld-tour/schedule/2027/\n\nViewing schedule pend
- ing. This placeholder will become timed viewing entries when confirmed cov
- erage is announced.
-URL:https://www.pgatour.com/schedule/2027
-CATEGORIES:SPORTS,GOLF,PGA TOUR
+ /www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament cover
+ age\nWatch on: Golf Channel\nJan 27\, 2:00 PM CST – Jan 27\, 6:00 PM CST
+ \nTerritory: United States\nOfficial source: https://www.sentry.com/golf/t
+ he-sentry
+URL:https://www.sentry.com/golf/the-sentry
+CATEGORIES:SPORTS,GOLF,BROADCAST
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: The Sentry — Golf Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:eda5c4dc-059c-5095-be9d-e5373d19e89e
+DTSTAMP:20261207T143004Z
+LAST-MODIFIED:20261207T143004Z
+SEQUENCE:1
+DTSTART:20270128T200000Z
+DTEND:20270129T000000Z
+SUMMARY:Watch: The Sentry — Golf Channel
+LOCATION:Torrey Pines Golf Course (South Course\, North Course) - San Diego
+ \, California\, USA
+DESCRIPTION:Tours: PGA TOUR.\nPGA TOUR classification: Regular Season.\nOff
+ icial tournament week: Jan. 25-30\, 2027.\nFedExCup points: 500.\nCourse(s
+ ): Torrey Pines Golf Course (South Course\, North Course).\nLocation: San 
+ Diego\, California\, USA.\nWednesday-Saturday competition\; the only sched
+ uled Saturday finish on TOUR.\nSchedule details may change.\nPGA TOUR sour
+ ce: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announ
+ ces-2027-schedule-through-tour-championship\nDP World Tour source: https:/
+ /www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament cover
+ age\nWatch on: Golf Channel\nJan 28\, 2:00 PM CST – Jan 28\, 6:00 PM CST
+ \nTerritory: United States\nOfficial source: https://www.sentry.com/golf/t
+ he-sentry
+URL:https://www.sentry.com/golf/the-sentry
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: The Sentry — Golf Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:95c7ef20-0d95-5db9-94f8-75ce285f0e5f
+DTSTAMP:20261207T143004Z
+LAST-MODIFIED:20261207T143004Z
+SEQUENCE:1
+DTSTART:20270129T200000Z
+DTEND:20270129T220000Z
+SUMMARY:Watch: The Sentry — Golf Channel
+LOCATION:Torrey Pines Golf Course (South Course\, North Course) - San Diego
+ \, California\, USA
+DESCRIPTION:Tours: PGA TOUR.\nPGA TOUR classification: Regular Season.\nOff
+ icial tournament week: Jan. 25-30\, 2027.\nFedExCup points: 500.\nCourse(s
+ ): Torrey Pines Golf Course (South Course\, North Course).\nLocation: San 
+ Diego\, California\, USA.\nWednesday-Saturday competition\; the only sched
+ uled Saturday finish on TOUR.\nSchedule details may change.\nPGA TOUR sour
+ ce: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announ
+ ces-2027-schedule-through-tour-championship\nDP World Tour source: https:/
+ /www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament cover
+ age\nWatch on: Golf Channel\nJan 29\, 2:00 PM CST – Jan 29\, 4:00 PM CST
+ \nTerritory: United States\nOfficial source: https://www.sentry.com/golf/t
+ he-sentry
+URL:https://www.sentry.com/golf/the-sentry
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: The Sentry — Golf Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:905917d4-dbb0-51dc-b3fd-f9d7eda7cc99
+DTSTAMP:20261207T143004Z
+LAST-MODIFIED:20261207T143004Z
+SEQUENCE:1
+DTSTART:20270129T220000Z
+DTEND:20270130T010000Z
+SUMMARY:Watch: The Sentry — CBS
+LOCATION:Torrey Pines Golf Course (South Course\, North Course) - San Diego
+ \, California\, USA
+DESCRIPTION:Tours: PGA TOUR.\nPGA TOUR classification: Regular Season.\nOff
+ icial tournament week: Jan. 25-30\, 2027.\nFedExCup points: 500.\nCourse(s
+ ): Torrey Pines Golf Course (South Course\, North Course).\nLocation: San 
+ Diego\, California\, USA.\nWednesday-Saturday competition\; the only sched
+ uled Saturday finish on TOUR.\nSchedule details may change.\nPGA TOUR sour
+ ce: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announ
+ ces-2027-schedule-through-tour-championship\nDP World Tour source: https:/
+ /www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament cover
+ age\nWatch on: CBS\nJan 29\, 4:00 PM CST – Jan 29\, 7:00 PM CST\nTerrito
+ ry: United States\nOfficial source: https://www.sentry.com/golf/the-sentry
+URL:https://www.sentry.com/golf/the-sentry
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: The Sentry — CBS
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:eb2c8e10-d4d6-566a-915c-7b72b90d3bfc
+DTSTAMP:20261207T143004Z
+LAST-MODIFIED:20261207T143004Z
+SEQUENCE:1
+DTSTART:20270130T190000Z
+DTEND:20270130T210000Z
+SUMMARY:Watch: The Sentry — Golf Channel
+LOCATION:Torrey Pines Golf Course (South Course\, North Course) - San Diego
+ \, California\, USA
+DESCRIPTION:Tours: PGA TOUR.\nPGA TOUR classification: Regular Season.\nOff
+ icial tournament week: Jan. 25-30\, 2027.\nFedExCup points: 500.\nCourse(s
+ ): Torrey Pines Golf Course (South Course\, North Course).\nLocation: San 
+ Diego\, California\, USA.\nWednesday-Saturday competition\; the only sched
+ uled Saturday finish on TOUR.\nSchedule details may change.\nPGA TOUR sour
+ ce: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announ
+ ces-2027-schedule-through-tour-championship\nDP World Tour source: https:/
+ /www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament cover
+ age\nWatch on: Golf Channel\nJan 30\, 1:00 PM CST – Jan 30\, 3:00 PM CST
+ \nTerritory: United States\nOfficial source: https://www.sentry.com/golf/t
+ he-sentry
+URL:https://www.sentry.com/golf/the-sentry
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: The Sentry — Golf Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:c8d5d6de-c2a3-5d74-bc4d-8f21bbd4d8e0
+DTSTAMP:20261207T143004Z
+LAST-MODIFIED:20261207T143004Z
+SEQUENCE:1
+DTSTART:20270130T210000Z
+DTEND:20270131T010000Z
+SUMMARY:Watch: The Sentry — CBS
+LOCATION:Torrey Pines Golf Course (South Course\, North Course) - San Diego
+ \, California\, USA
+DESCRIPTION:Tours: PGA TOUR.\nPGA TOUR classification: Regular Season.\nOff
+ icial tournament week: Jan. 25-30\, 2027.\nFedExCup points: 500.\nCourse(s
+ ): Torrey Pines Golf Course (South Course\, North Course).\nLocation: San 
+ Diego\, California\, USA.\nWednesday-Saturday competition\; the only sched
+ uled Saturday finish on TOUR.\nSchedule details may change.\nPGA TOUR sour
+ ce: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announ
+ ces-2027-schedule-through-tour-championship\nDP World Tour source: https:/
+ /www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament cover
+ age\nWatch on: CBS\nJan 30\, 3:00 PM CST – Jan 30\, 7:00 PM CST\nTerrito
+ ry: United States\nOfficial source: https://www.sentry.com/golf/the-sentry
+URL:https://www.sentry.com/golf/the-sentry
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: The Sentry — CBS
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:dd04021c-aeb9-5141-abcb-01c7e4b2913e

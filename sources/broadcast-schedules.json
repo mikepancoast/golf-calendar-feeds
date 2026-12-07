@@ -3,7 +3,7 @@
     "name": "Golf Broadcast Schedule",
     "description": "Confirmed television and streaming windows for tournaments in the golf calendar. Times are stored in UTC and displayed in the subscriber's local time zone.",
     "namespace": "8de9f640-2344-4bcd-a3bf-2d2a79b244f1",
-    "generatedAt": "20261201T125858Z",
+    "generatedAt": "20261207T143004Z",
     "sourceUrls": [
       "https://www.pgatour.com/watch",
       "https://internationalmedia.pgatour.com/schedules",
@@ -27,7 +27,7 @@
       "publishedTimeLabel": "Wednesday, December 16, 2026, 7-11 p.m. ET",
       "territory": "United States",
       "location": "Trump National Golf Club Jupiter - Jupiter, Florida, USA",
-      "note": "Rory McIlroy and Scottie Scheffler captain opposing four-player teams. Golf Channel lists pregame from 7\u20137:30 p.m., competition from 7:30\u201310:30 p.m., and postgame from 10:30\u201311 p.m. Eastern.",
+      "note": "Rory McIlroy and Scottie Scheffler captain opposing four-player teams. Golf Channel lists pregame from 7–7:30 p.m., competition from 7:30–10:30 p.m., and postgame from 10:30–11 p.m. Eastern.",
       "sourceUrl": "https://thegolfchannelgames.com/",
       "announcementUrl": "https://www.golfchannel.com/news/news/2026-optum-golf-channel-games-how-to-watch-teams-competition-lineup",
       "sequence": 1,
@@ -379,7 +379,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 3, 2026, 9:30 AM \u2013 12:00 PM ET",
+      "publishedTimeLabel": "December 3, 2026, 9:30 AM – 12:00 PM ET",
       "territory": "United States",
       "sourceUrl": "https://worldchampionscup.com/broadcast-schedule/",
       "sequence": 0,
@@ -397,7 +397,7 @@
       "platforms": [
         "ESPN2"
       ],
-      "publishedTimeLabel": "December 3, 2026, 12:00 PM \u2013 4:00 PM ET",
+      "publishedTimeLabel": "December 3, 2026, 12:00 PM – 4:00 PM ET",
       "territory": "United States",
       "sourceUrl": "https://worldchampionscup.com/broadcast-schedule/",
       "sequence": 0,
@@ -415,7 +415,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 4, 2026, 9:30 AM \u2013 12:00 PM ET",
+      "publishedTimeLabel": "December 4, 2026, 9:30 AM – 12:00 PM ET",
       "territory": "United States",
       "sourceUrl": "https://worldchampionscup.com/broadcast-schedule/",
       "sequence": 0,
@@ -433,7 +433,7 @@
       "platforms": [
         "ESPN2"
       ],
-      "publishedTimeLabel": "December 4, 2026, 12:00 PM \u2013 4:00 PM ET",
+      "publishedTimeLabel": "December 4, 2026, 12:00 PM – 4:00 PM ET",
       "territory": "United States",
       "sourceUrl": "https://worldchampionscup.com/broadcast-schedule/",
       "sequence": 0,
@@ -451,7 +451,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 6, 2026, 9:30 AM \u2013 11:00 AM ET",
+      "publishedTimeLabel": "December 6, 2026, 9:30 AM – 11:00 AM ET",
       "territory": "United States",
       "sourceUrl": "https://worldchampionscup.com/broadcast-schedule/",
       "sequence": 0,
@@ -469,7 +469,7 @@
       "platforms": [
         "ABC"
       ],
-      "publishedTimeLabel": "December 6, 2026, 1:00 PM \u2013 4:00 PM ET",
+      "publishedTimeLabel": "December 6, 2026, 1:00 PM – 4:00 PM ET",
       "territory": "United States",
       "sourceUrl": "https://worldchampionscup.com/broadcast-schedule/",
       "sequence": 0,
@@ -924,7 +924,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 3, 2026, 4\u20139:30 a.m. ET",
+      "publishedTimeLabel": "December 3, 2026, 4–9:30 a.m. ET",
       "territory": "United States",
       "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge",
       "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
@@ -946,7 +946,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 4, 2026, 4\u20139:30 a.m. ET",
+      "publishedTimeLabel": "December 4, 2026, 4–9:30 a.m. ET",
       "territory": "United States",
       "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge",
       "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
@@ -968,7 +968,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 5, 2026, 4\u20139:30 a.m. ET",
+      "publishedTimeLabel": "December 5, 2026, 4–9:30 a.m. ET",
       "territory": "United States",
       "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge",
       "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
@@ -990,7 +990,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 6, 2026, 4\u20139:30 a.m. ET",
+      "publishedTimeLabel": "December 6, 2026, 4–9:30 a.m. ET",
       "territory": "United States",
       "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge",
       "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
@@ -1012,7 +1012,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 2, 2026, 3\u20138 p.m. ET",
+      "publishedTimeLabel": "December 2, 2026, 3–8 p.m. ET",
       "territory": "United States",
       "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
       "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
@@ -1034,7 +1034,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 2, 2026, 8 p.m.\u20131 a.m. next day ET",
+      "publishedTimeLabel": "December 2, 2026, 8 p.m.–1 a.m. next day ET",
       "territory": "United States",
       "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
       "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
@@ -1056,7 +1056,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 3, 2026, 8 p.m.\u20131 a.m. next day ET",
+      "publishedTimeLabel": "December 3, 2026, 8 p.m.–1 a.m. next day ET",
       "territory": "United States",
       "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
       "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
@@ -1078,7 +1078,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 4, 2026, 8 p.m.\u20131 a.m. next day ET",
+      "publishedTimeLabel": "December 4, 2026, 8 p.m.–1 a.m. next day ET",
       "territory": "United States",
       "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
       "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
@@ -1100,7 +1100,7 @@
       "platforms": [
         "Golf Channel"
       ],
-      "publishedTimeLabel": "December 5, 2026, 8 p.m.\u20131 a.m. next day ET",
+      "publishedTimeLabel": "December 5, 2026, 8 p.m.–1 a.m. next day ET",
       "territory": "United States",
       "sourceUrl": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
       "announcementUrl": "https://www.golfchannel.com/watch/tournaments-and-streams",
@@ -1108,6 +1108,132 @@
       "status": "CONFIRMED",
       "sequence": 0,
       "lastModified": "20261201T125858Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "sentry-2027-2027-01-27-golf-channel",
+      "summary": "Watch: The Sentry",
+      "tournament": "The Sentry",
+      "tournamentId": "event-002",
+      "tour": "PGA TOUR",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2027-01-27T20:00:00Z",
+      "endUtc": "2027-01-28T00:00:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "January 27, 2027, 3-7 p.m. ET",
+      "territory": "United States",
+      "location": "Torrey Pines Golf Course - San Diego, California, USA",
+      "sourceUrl": "https://www.sentry.com/golf/the-sentry",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261207T143004Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "sentry-2027-2027-01-28-golf-channel",
+      "summary": "Watch: The Sentry",
+      "tournament": "The Sentry",
+      "tournamentId": "event-002",
+      "tour": "PGA TOUR",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2027-01-28T20:00:00Z",
+      "endUtc": "2027-01-29T00:00:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "January 28, 2027, 3-7 p.m. ET",
+      "territory": "United States",
+      "location": "Torrey Pines Golf Course - San Diego, California, USA",
+      "sourceUrl": "https://www.sentry.com/golf/the-sentry",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261207T143004Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "sentry-2027-2027-01-29-golf-channel",
+      "summary": "Watch: The Sentry",
+      "tournament": "The Sentry",
+      "tournamentId": "event-002",
+      "tour": "PGA TOUR",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2027-01-29T20:00:00Z",
+      "endUtc": "2027-01-29T22:00:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "January 29, 2027, 3-5 p.m. ET",
+      "territory": "United States",
+      "location": "Torrey Pines Golf Course - San Diego, California, USA",
+      "sourceUrl": "https://www.sentry.com/golf/the-sentry",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261207T143004Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "sentry-2027-2027-01-29-cbs",
+      "summary": "Watch: The Sentry",
+      "tournament": "The Sentry",
+      "tournamentId": "event-002",
+      "tour": "PGA TOUR",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2027-01-29T22:00:00Z",
+      "endUtc": "2027-01-30T01:00:00Z",
+      "platforms": [
+        "CBS"
+      ],
+      "publishedTimeLabel": "January 29, 2027, 5-8 p.m. ET",
+      "territory": "United States",
+      "location": "Torrey Pines Golf Course - San Diego, California, USA",
+      "sourceUrl": "https://www.sentry.com/golf/the-sentry",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261207T143004Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "sentry-2027-2027-01-30-golf-channel",
+      "summary": "Watch: The Sentry",
+      "tournament": "The Sentry",
+      "tournamentId": "event-002",
+      "tour": "PGA TOUR",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2027-01-30T19:00:00Z",
+      "endUtc": "2027-01-30T21:00:00Z",
+      "platforms": [
+        "Golf Channel"
+      ],
+      "publishedTimeLabel": "January 30, 2027, 2-4 p.m. ET",
+      "territory": "United States",
+      "location": "Torrey Pines Golf Course - San Diego, California, USA",
+      "sourceUrl": "https://www.sentry.com/golf/the-sentry",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261207T143004Z",
+      "alarmMinutes": 15
+    },
+    {
+      "id": "sentry-2027-2027-01-30-cbs",
+      "summary": "Watch: The Sentry",
+      "tournament": "The Sentry",
+      "tournamentId": "event-002",
+      "tour": "PGA TOUR",
+      "coverageType": "Live tournament coverage",
+      "startUtc": "2027-01-30T21:00:00Z",
+      "endUtc": "2027-01-31T01:00:00Z",
+      "platforms": [
+        "CBS"
+      ],
+      "publishedTimeLabel": "January 30, 2027, 4-8 p.m. ET",
+      "territory": "United States",
+      "location": "Torrey Pines Golf Course - San Diego, California, USA",
+      "sourceUrl": "https://www.sentry.com/golf/the-sentry",
+      "status": "CONFIRMED",
+      "sequence": 0,
+      "lastModified": "20261207T143004Z",
       "alarmMinutes": 15
     }
   ]
