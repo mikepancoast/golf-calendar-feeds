@@ -632,9 +632,9 @@
     },
     "dp-004": {
       "id": "dp-004",
-      "fingerprint": "{\"id\":\"dp-004\",\"summary\":\"AfrAsia Bank Mauritius Open\",\"start\":\"2026-12-10\",\"end\":\"2026-12-13\",\"course\":\"Mont Choisy Le Golf\",\"location\":\"Mont Choisy Le Golf - Grand Baie, Mauritius\",\"swing\":\"Opening Swing\",\"points\":3000,\"tours\":[\"DP World Tour\"],\"description\":\"Tours: DP World Tour.\\nDP World Tour swing: Opening Swing.\\nRace to Dubai ranking points: 3,000.\\nCourse(s): Mont Choisy Le Golf.\\nLocation: Grand Baie, Mauritius.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nViewing schedule pending. This placeholder will become timed viewing entries when confirmed coverage is announced.\",\"url\":\"https://www.europeantour.com/dpworld-tour/schedule/2027/\",\"categories\":[\"SPORTS\",\"GOLF\",\"DP WORLD TOUR\"],\"uid\":\"urn:uuid:d4fba4b9-42af-5f49-a9f6-0e74bdb3f721\"}",
-      "sequence": 2,
-      "lastModified": "20261113T015616Z"
+      "fingerprint": "{\"id\":\"dp-004\",\"summary\":\"Watch: AfrAsia Bank Mauritius Open — Golf Channel\",\"startUtc\":\"2026-12-10T08:30:00Z\",\"endUtc\":\"2026-12-10T13:30:00Z\",\"status\":\"CONFIRMED\",\"location\":\"Mont Choisy Le Golf - Grand Baie, Mauritius\",\"url\":\"https://www.golfchannel.com/watch/on-air-schedule\",\"description\":\"Tours: DP World Tour.\\nDP World Tour swing: Opening Swing.\\nRace to Dubai ranking points: 3,000.\\nCourse(s): Mont Choisy Le Golf.\\nLocation: Grand Baie, Mauritius.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nLive tournament coverage\\nWatch on: Golf Channel\\nDec 10, 2:30 AM CST – Dec 10, 7:30 AM CST\\nTerritory: United States\\nOfficial source: https://www.golfchannel.com/watch/on-air-schedule\\nGolf Channel on-air schedule boundary at 8:30 a.m. ET corroborated by official DP World Tour world-feed end at 13:30 GMT. Later same-round listings not added as live coverage.\",\"categories\":[\"SPORTS\",\"GOLF\",\"BROADCAST\"],\"alarmMinutes\":15,\"uid\":\"urn:uuid:d4fba4b9-42af-5f49-a9f6-0e74bdb3f721\"}",
+      "sequence": 3,
+      "lastModified": "20261210T134121Z"
     },
     "tgl:tgl-2027-regular-01-boston-motor-city": {
       "id": "tgl:tgl-2027-regular-01-boston-motor-city",
@@ -1391,6 +1391,12 @@
       "fingerprint": "{\"id\":\"broadcast:sentry-2027-2027-01-30-cbs\",\"summary\":\"Watch: The Sentry — CBS\",\"startUtc\":\"2027-01-30T21:00:00Z\",\"endUtc\":\"2027-01-31T01:00:00Z\",\"status\":\"CONFIRMED\",\"location\":\"Torrey Pines Golf Course (South Course, North Course) - San Diego, California, USA\",\"url\":\"https://www.sentry.com/golf/the-sentry\",\"description\":\"Tours: PGA TOUR.\\nPGA TOUR classification: Regular Season.\\nOfficial tournament week: Jan. 25-30, 2027.\\nFedExCup points: 500.\\nCourse(s): Torrey Pines Golf Course (South Course, North Course).\\nLocation: San Diego, California, USA.\\nWednesday-Saturday competition; the only scheduled Saturday finish on TOUR.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nLive tournament coverage\\nWatch on: CBS\\nJan 30, 3:00 PM CST – Jan 30, 7:00 PM CST\\nTerritory: United States\\nOfficial source: https://www.sentry.com/golf/the-sentry\",\"categories\":[\"SPORTS\",\"GOLF\",\"BROADCAST\"],\"alarmMinutes\":15,\"uid\":\"urn:uuid:7cb41973-86df-554b-98d8-b3547baf8fab\"}",
       "sequence": 1,
       "lastModified": "20261207T143004Z"
+    },
+    "broadcast:mauritius-open-2026-12-11-golf-channel": {
+      "id": "broadcast:mauritius-open-2026-12-11-golf-channel",
+      "fingerprint": "{\"id\":\"broadcast:mauritius-open-2026-12-11-golf-channel\",\"summary\":\"Watch: AfrAsia Bank Mauritius Open — Golf Channel\",\"startUtc\":\"2026-12-11T08:30:00Z\",\"endUtc\":\"2026-12-11T13:30:00Z\",\"status\":\"CONFIRMED\",\"location\":\"Mont Choisy Le Golf - Grand Baie, Mauritius\",\"url\":\"https://www.golfchannel.com/watch/on-air-schedule\",\"description\":\"Tours: DP World Tour.\\nDP World Tour swing: Opening Swing.\\nRace to Dubai ranking points: 3,000.\\nCourse(s): Mont Choisy Le Golf.\\nLocation: Grand Baie, Mauritius.\\nSchedule details may change.\\nPGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship\\nDP World Tour source: https://www.europeantour.com/dpworld-tour/schedule/2027/\\n\\nLive tournament coverage\\nWatch on: Golf Channel\\nDec 11, 2:30 AM CST – Dec 11, 7:30 AM CST\\nTerritory: United States\\nOfficial source: https://www.golfchannel.com/watch/on-air-schedule\\nGolf Channel on-air schedule boundary at 8:30 a.m. ET corroborated by official DP World Tour world-feed end at 13:30 GMT. Later same-round listings not added as live coverage.\",\"categories\":[\"SPORTS\",\"GOLF\",\"BROADCAST\"],\"alarmMinutes\":15,\"uid\":\"urn:uuid:95c694e2-c269-5f7f-9e7f-e3a7fb68931e\"}",
+      "sequence": 1,
+      "lastModified": "20261210T134121Z"
     }
   },
   "retired": [],
@@ -1405,7 +1411,8 @@
     "dp-001": "bmw-australian-pga-2026-2026-11-25-mobile",
     "dp-002": "australian-open-2026-12-02-15-golf-channel",
     "dp-003": "nedbank-2026-12-03-04-golf-channel",
-    "event-002": "sentry-2027-2027-01-27-golf-channel"
+    "event-002": "sentry-2027-2027-01-27-golf-channel",
+    "dp-004": "mauritius-open-2026-12-10-golf-channel"
   },
   "retiredHistory": [
     {

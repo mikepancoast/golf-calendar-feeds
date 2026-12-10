@@ -12,7 +12,7 @@ DESCRIPTION:All-day tournament placeholders become timed U.S. viewing windo
 X-WR-CALDESC:All-day tournament placeholders become timed U.S. viewing wind
  ows when announced. Men’s PGA TOUR\, DP World Tour\, majors\, team cups\
  , selected amateur championships\, exhibitions\, TGL and Olympic golf.
-LAST-MODIFIED:20261207T143004Z
+LAST-MODIFIED:20261210T134121Z
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -1364,26 +1364,65 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:d4fba4b9-42af-5f49-a9f6-0e74bdb3f721
-DTSTAMP:20261113T015616Z
-LAST-MODIFIED:20261113T015616Z
-SEQUENCE:2
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261214
-SUMMARY:AfrAsia Bank Mauritius Open
+DTSTAMP:20261210T134121Z
+LAST-MODIFIED:20261210T134121Z
+SEQUENCE:3
+DTSTART:20261210T083000Z
+DTEND:20261210T133000Z
+SUMMARY:Watch: AfrAsia Bank Mauritius Open — Golf Channel
 LOCATION:Mont Choisy Le Golf - Grand Baie\, Mauritius
 DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
  e to Dubai ranking points: 3\,000.\nCourse(s): Mont Choisy Le Golf.\nLocat
  ion: Grand Baie\, Mauritius.\nSchedule details may change.\nPGA TOUR sourc
  e: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announc
  es-2027-schedule-through-tour-championship\nDP World Tour source: https://
- www.europeantour.com/dpworld-tour/schedule/2027/\n\nViewing schedule pendi
- ng. This placeholder will become timed viewing entries when confirmed cove
- rage is announced.
-URL:https://www.europeantour.com/dpworld-tour/schedule/2027/
-CATEGORIES:SPORTS,GOLF,DP WORLD TOUR
+ www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament covera
+ ge\nWatch on: Golf Channel\nDec 10\, 2:30 AM CST – Dec 10\, 7:30 AM CST\
+ nTerritory: United States\nOfficial source: https://www.golfchannel.com/wa
+ tch/on-air-schedule\nGolf Channel on-air schedule boundary at 8:30 a.m. ET
+  corroborated by official DP World Tour world-feed end at 13:30 GMT. Later
+  same-round listings not added as live coverage.
+URL:https://www.golfchannel.com/watch/on-air-schedule
+CATEGORIES:SPORTS,GOLF,BROADCAST
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: AfrAsia Bank Mauritius Open — Golf Channel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:95c694e2-c269-5f7f-9e7f-e3a7fb68931e
+DTSTAMP:20261210T134121Z
+LAST-MODIFIED:20261210T134121Z
+SEQUENCE:1
+DTSTART:20261211T083000Z
+DTEND:20261211T133000Z
+SUMMARY:Watch: AfrAsia Bank Mauritius Open — Golf Channel
+LOCATION:Mont Choisy Le Golf - Grand Baie\, Mauritius
+DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Opening Swing.\nRac
+ e to Dubai ranking points: 3\,000.\nCourse(s): Mont Choisy Le Golf.\nLocat
+ ion: Grand Baie\, Mauritius.\nSchedule details may change.\nPGA TOUR sourc
+ e: https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announc
+ es-2027-schedule-through-tour-championship\nDP World Tour source: https://
+ www.europeantour.com/dpworld-tour/schedule/2027/\n\nLive tournament covera
+ ge\nWatch on: Golf Channel\nDec 11\, 2:30 AM CST – Dec 11\, 7:30 AM CST\
+ nTerritory: United States\nOfficial source: https://www.golfchannel.com/wa
+ tch/on-air-schedule\nGolf Channel on-air schedule boundary at 8:30 a.m. ET
+  corroborated by official DP World Tour world-feed end at 13:30 GMT. Later
+  same-round listings not added as live coverage.
+URL:https://www.golfchannel.com/watch/on-air-schedule
+CATEGORIES:SPORTS,GOLF,BROADCAST
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: AfrAsia Bank Mauritius Open — Golf Channel
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:dab74d2e-681c-5b89-8b35-63fecdf4fa80

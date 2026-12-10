@@ -14,7 +14,7 @@ X-WR-CALDESC:Remaining 2026 PGA TOUR\, DP World Tour\, PGA TOUR Champions\,
   and nationally notable special events\, supplemented by the existing DP W
  orld Tour 2027 openers\, TGL\, and confirmed broadcast feeds. LPGA and LPG
  A co-sanctioned events are excluded.
-LAST-MODIFIED:20261207T143004Z
+LAST-MODIFIED:20261210T134121Z
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -842,8 +842,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:192e474c-4d36-50b4-8621-fc679489b37b
-DTSTAMP:20261207T143004Z
-LAST-MODIFIED:20261207T143004Z
+DTSTAMP:20261210T134121Z
+LAST-MODIFIED:20261210T134121Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261130
@@ -1139,8 +1139,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:17f02984-e0f1-54f3-906d-1916e2e63e3a
-DTSTAMP:20261207T143004Z
-LAST-MODIFIED:20261207T143004Z
+DTSTAMP:20261210T134121Z
+LAST-MODIFIED:20261210T134121Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
@@ -1181,8 +1181,8 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:5908506f-25ac-5fd8-ad60-e58097a61c7f
-DTSTAMP:20261207T143004Z
-LAST-MODIFIED:20261207T143004Z
+DTSTAMP:20261210T134121Z
+LAST-MODIFIED:20261210T134121Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
@@ -1738,8 +1738,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:deba6425-ce18-545e-9482-88e97f2b2930
-DTSTAMP:20261207T143004Z
-LAST-MODIFIED:20261207T143004Z
+DTSTAMP:20261210T134121Z
+LAST-MODIFIED:20261210T134121Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261214
@@ -1779,6 +1779,60 @@ CATEGORIES:SPORTS,GOLF,LATE 2026,PGA TOUR,QUALIFYING TOURNAMENT
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:23a3708d-f0f8-5c1c-83cd-8dc30c854f55
+DTSTAMP:20261210T134121Z
+LAST-MODIFIED:20261210T134121Z
+SEQUENCE:0
+DTSTART:20261210T083000Z
+DTEND:20261210T133000Z
+SUMMARY:Watch: AfrAsia Bank Mauritius Open
+DESCRIPTION:Live tournament coverage of AfrAsia Bank Mauritius Open.\nTour 
+ or organizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: Dec
+ ember 10\, 2026\, 3:30-8:30 a.m. ET.\nTerritory: United States.\nGolf Chan
+ nel on-air schedule boundary at 8:30 a.m. ET corroborated by official DP W
+ orld Tour world-feed end at 13:30 GMT. Later same-round listings not added
+  as live coverage.\nBroadcast details may change.\nOfficial source: https:
+ //www.golfchannel.com/watch/on-air-schedule\nOfficial announcement: https:
+ //www.europeantour.com/dpworld-tour/soudal-open-2026/tv-schedule
+URL:https://www.golfchannel.com/watch/on-air-schedule
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: AfrAsia Bank Mauritius Open
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:48251052-04b8-5aae-a578-c0ab091a5d97
+DTSTAMP:20261210T134121Z
+LAST-MODIFIED:20261210T134121Z
+SEQUENCE:0
+DTSTART:20261211T083000Z
+DTEND:20261211T133000Z
+SUMMARY:Watch: AfrAsia Bank Mauritius Open
+DESCRIPTION:Live tournament coverage of AfrAsia Bank Mauritius Open.\nTour 
+ or organizer: DP World Tour.\nWatch on: Golf Channel.\nPublished time: Dec
+ ember 11\, 2026\, 3:30-8:30 a.m. ET.\nTerritory: United States.\nGolf Chan
+ nel on-air schedule boundary at 8:30 a.m. ET corroborated by official DP W
+ orld Tour world-feed end at 13:30 GMT. Later same-round listings not added
+  as live coverage.\nBroadcast details may change.\nOfficial source: https:
+ //www.golfchannel.com/watch/on-air-schedule\nOfficial announcement: https:
+ //www.europeantour.com/dpworld-tour/soudal-open-2026/tv-schedule
+URL:https://www.golfchannel.com/watch/on-air-schedule
+CATEGORIES:SPORTS,GOLF,BROADCAST,DP WORLD TOUR,GOLF CHANNEL
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Watch: AfrAsia Bank Mauritius Open
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:102af878-aa62-5544-8d1a-7baad4f1645c
