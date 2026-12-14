@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "rebuiltAt": "2026-12-10",
+  "rebuiltAt": "2026-12-14",
   "feeds": [
     {
       "id": "pga-tour-2027",
@@ -23,8 +23,8 @@
       "id": "dp-world-tour-2027",
       "filename": "dp-world-tour-2027.ics",
       "name": "DP World Tour 2027 Season",
-      "eventCount": 39,
-      "allDayEventCount": 39,
+      "eventCount": 41,
+      "allDayEventCount": 41,
       "timedEventCount": 0,
       "sharedEventCount": 0,
       "broadcastEventCount": 0,
@@ -32,8 +32,8 @@
       "yearEndEventCount": 0,
       "championsEventCount": 0,
       "amateurEventCount": 0,
-      "generatedAt": "20261019T180000Z",
-      "sha256": "529d702712bdaf9c44c2706d42b649d475a21af1b9a699df3594ae7baf1aa2b2",
+      "generatedAt": "20261214T130012Z",
+      "sha256": "6f059a24ab28ca0dc6bcb899eb1ef4e7850247b0202140a3602d7864c99adbe4",
       "source": "sources/dp-world-tour-2027.json"
     },
     {
@@ -91,17 +91,17 @@
       "id": "golf-broadcasts",
       "filename": "golf-broadcasts.ics",
       "name": "Men’s Golf — Tournaments & Viewing",
-      "eventCount": 136,
-      "allDayEventCount": 71,
+      "eventCount": 138,
+      "allDayEventCount": 73,
       "timedEventCount": 65,
       "sharedEventCount": 0,
-      "broadcastEventCount": 136,
+      "broadcastEventCount": 138,
       "tglEventCount": 0,
       "yearEndEventCount": 0,
       "championsEventCount": 0,
       "amateurEventCount": 0,
-      "generatedAt": "20261210T134121Z",
-      "sha256": "5f4e4c510cbbb9687c85e294437cf45e432a2a2ae7f024c083a19f7bcee08f88",
+      "generatedAt": "20261214T130025Z",
+      "sha256": "1ac8e203b3fdd9d24734292efc859d6a4fb4d30a85c63623706347a2aca5bc60",
       "source": "sources/broadcast-schedules.json"
     },
     {
@@ -117,16 +117,16 @@
       "yearEndEventCount": 75,
       "championsEventCount": 0,
       "amateurEventCount": 0,
-      "generatedAt": "20261210T134121Z",
-      "sha256": "2512bbf4749fdaeffe32d50dad2417d38a2cec030898a706f76314653c8163fe",
+      "generatedAt": "20261214T130012Z",
+      "sha256": "b82a968809d4612f913645504013c29dd1ccab2527dcd2321880aa2341cc661f",
       "source": "sources/golf-late-2026.json"
     },
     {
       "id": "golf-2027-pga-dp-world",
       "filename": "golf-2027-pga-dp-world.ics",
       "name": "Men’s Golf — Tournaments & Viewing",
-      "eventCount": 136,
-      "allDayEventCount": 71,
+      "eventCount": 138,
+      "allDayEventCount": 73,
       "timedEventCount": 65,
       "sharedEventCount": 0,
       "broadcastEventCount": 0,
@@ -134,8 +134,8 @@
       "yearEndEventCount": 0,
       "championsEventCount": 0,
       "amateurEventCount": 0,
-      "generatedAt": "20261210T134121Z",
-      "sha256": "26a216f4d7ff81d95e2d3879f18360941d584da4f4fcc119221ff2a1964d967e",
+      "generatedAt": "20261214T130025Z",
+      "sha256": "465972d81942e1d344b9cd61d374a73a9d06c53e0f730afa7c903e4272134820",
       "source": [
         "pga-tour-2027",
         "dp-world-tour-2027"

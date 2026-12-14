@@ -12,7 +12,7 @@ DESCRIPTION:All-day tournament placeholders become timed U.S. viewing windo
 X-WR-CALDESC:All-day tournament placeholders become timed U.S. viewing wind
  ows when announced. Men’s PGA TOUR\, DP World Tour\, majors\, team cups\
  , selected amateur championships\, exhibitions\, TGL and Olympic golf.
-LAST-MODIFIED:20261210T134121Z
+LAST-MODIFIED:20261214T130025Z
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -2078,21 +2078,23 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:21cbd48c-734b-5e01-8b04-fbb61605831c
-DTSTAMP:20261113T015616Z
-LAST-MODIFIED:20261113T015616Z
-SEQUENCE:2
+DTSTAMP:20261214T130025Z
+LAST-MODIFIED:20261214T130025Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270222
 SUMMARY:Magical Kenya Open
-LOCATION:Karen Country Club - Nairobi\, Kenya
+LOCATION:Muthaiga Golf Club - Nairobi\, Kenya
 DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: International Swing
- .\nRace to Dubai ranking points: 3\,500.\nCourse(s): Karen Country Club.\n
- Location: Nairobi\, Kenya.\nSchedule details may change.\nPGA TOUR source:
-  https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces
- -2027-schedule-through-tour-championship\nDP World Tour source: https://ww
- w.europeantour.com/dpworld-tour/schedule/2027/\n\nViewing schedule pending
- . This placeholder will become timed viewing entries when confirmed covera
- ge is announced.
+ .\nRace to Dubai ranking points: 3\,500.\nCourse(s): Muthaiga Golf Club.\n
+ Location: Nairobi\, Kenya.\nVenue updated from Karen Country Club to Mutha
+ iga Golf Club per official 2027 schedule checked December 14\, 2026. Previ
+ ous source retained in repository history.\nSchedule details may change.\n
+ PGA TOUR source: https://www.pgatour.com/article/news/latest/2026/08/26/pg
+ a-tour-announces-2027-schedule-through-tour-championship\nDP World Tour so
+ urce: https://www.europeantour.com/dpworld-tour/schedule/2027/\n\nViewing 
+ schedule pending. This placeholder will become timed viewing entries when 
+ confirmed coverage is announced.
 URL:https://www.europeantour.com/dpworld-tour/schedule/2027/
 CATEGORIES:SPORTS,GOLF,DP WORLD TOUR
 CLASS:PUBLIC
@@ -2413,6 +2415,30 @@ DESCRIPTION:Tours: PGA TOUR.\nPGA TOUR classification: Signature Event.\nOf
  ll become timed viewing entries when confirmed coverage is announced.
 URL:https://www.pgatour.com/schedule/2027
 CATEGORIES:SPORTS,GOLF,PGA TOUR
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ff0e9beb-4920-5c95-94cf-f76483114f10
+DTSTAMP:20261214T130025Z
+LAST-MODIFIED:20261214T130025Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Hero Indian Open
+LOCATION:DLF Golf & Country Club - Gurugram\, India
+DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Asian Swing.\nRace 
+ to Dubai ranking points: 3\,500.\nCourse(s): DLF Golf & Country Club.\nLoc
+ ation: Gurugram\, India.\nDates and venue confirmed on the official DP Wor
+ ld Tour 2027 schedule December 14\, 2026\; U.S. broadcast times pending.\n
+ Schedule details may change.\nPGA TOUR source: https://www.pgatour.com/art
+ icle/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-
+ championship\nDP World Tour source: https://www.europeantour.com/dpworld-t
+ our/schedule/2027/\n\nViewing schedule pending. This placeholder will beco
+ me timed viewing entries when confirmed coverage is announced.
+URL:https://www.europeantour.com/dpworld-tour/schedule/2027/
+CATEGORIES:SPORTS,GOLF,DP WORLD TOUR
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -3465,6 +3491,30 @@ DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Back 9.\nRace to Du
  www.europeantour.com/dpworld-tour/schedule/2027/\n\nViewing schedule pendi
  ng. This placeholder will become timed viewing entries when confirmed cove
  rage is announced.
+URL:https://www.europeantour.com/dpworld-tour/schedule/2027/
+CATEGORIES:SPORTS,GOLF,DP WORLD TOUR
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:06942f03-94c4-5d6c-80c8-943c6b779312
+DTSTAMP:20261214T130025Z
+LAST-MODIFIED:20261214T130025Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271018
+SUMMARY:DP World India Championship
+LOCATION:TBC - India (venue to be confirmed)
+DESCRIPTION:Tours: DP World Tour.\nDP World Tour swing: Back 9.\nRace to Du
+ bai ranking points: 5\,000.\nCourse(s): TBC.\nLocation: India (venue to be
+  confirmed).\nDates published on the official DP World Tour 2027 schedule 
+ December 14\, 2026\; venue listed TBC and U.S. broadcast times pending.\nS
+ chedule details may change.\nPGA TOUR source: https://www.pgatour.com/arti
+ cle/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-c
+ hampionship\nDP World Tour source: https://www.europeantour.com/dpworld-to
+ ur/schedule/2027/\n\nViewing schedule pending. This placeholder will becom
+ e timed viewing entries when confirmed coverage is announced.
 URL:https://www.europeantour.com/dpworld-tour/schedule/2027/
 CATEGORIES:SPORTS,GOLF,DP WORLD TOUR
 CLASS:PUBLIC
